@@ -119,7 +119,7 @@ hovered = { fg = "#bb9af7", underline = true }
 # : Which {{{
 
 [which]
-mask            = { bg = "#414868" }
+mask            = { bg = "#000000" }
 cand            = { fg = "#9ece6a" }
 rest            = { fg = "#a9b1d6" }
 desc            = { fg = "#bb9af7" }
